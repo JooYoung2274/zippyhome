@@ -1,0 +1,11 @@
+node_modules
+dist
+frontend
+.claude
+.omc
+_workspace
+playwright-report
+e2e
+.git
+.DS_Store
+*.md
